@@ -153,7 +153,7 @@ The response is a JSON object that contains the companies list.<br>
 <b>To do this on the app</b>, click on the "Companies" button (1).<br>
 After that, a list of companies will appear (2), and the chosen company will appear in it's place (3) .<br><br>
 
-![App Companies](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotoscompanies.jpg)
+![App Companies](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/companies.jpg)
 
 </details>
 
@@ -210,7 +210,7 @@ The response is a JSON object that contains the stations list.<br>
 <b>To do this on the app</b>, click on the "Stations" button (1).<br>
 After that, a list of stations will appear (2), and the chosen station will appear in it's place (3) .<br><br>
 
-![App Stations](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotosstations.jpg)
+![App Stations](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/stations.jpg)
 
 </details>
 
@@ -263,7 +263,7 @@ After that, a list of customers will appear (2).<br>
 To select a customer for further actions, click on the customer from the list.<br>
 After that, the chosen customer will appear in it's place (3).<br><br>
 
-![App Customers](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotoscustomer.png)
+![App Customers](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/customer.png)
 
 </details>
 
@@ -458,7 +458,7 @@ The response is a JSON object that contains the transactions list.<br>
 After that select dates (2) and click on the "Transactions for company" button (3).<br>
 After that, a list a JSON like the above will in the text box (4).<br><br>
 
-![App Transactions for company](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotostransaction%20for%20company.png)
+![App Transactions for company](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/transaction%20for%20company.png)
 
 </details>
 
@@ -636,7 +636,7 @@ The response is a JSON object that contains the transaction list, similar to the
 After that select dates (2) and click on the "Transactions for station" button (3).<br>
 After that, the data will appear in the designated area (4).<br><br>
 
-![App Transactions for station](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotostransaction%20for%20station.png)
+![App Transactions for station](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/transaction%20for%20station.png)
 
 </details>
 
@@ -673,7 +673,7 @@ The response is a JSON object that contains the success status.<br>
 <b>To do this on the app</b>, first make sure that a customer is selected,than click on the "Activate customer" button (1).<br>
 After that, the customer will be activated and you will see a message (2).<br><br>
 
-![App Activate customer](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotosactivate.png)
+![App Activate customer](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/activate.png)
 
 </details>
 
@@ -711,7 +711,7 @@ The response is a JSON object that contains the success status.<br>
 <b>To do this on the app</b>, first make sure that a customer is selected,than click on the "Deactivate customer" button (1).<br>
 After that, the customer will be deactivated and you will see a message (2).<br><br>
 
-![App Deactivate customer](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotosdeactivate.jpg)
+![App Deactivate customer](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/deactivate.jpg)
 
 </details>
 
@@ -809,7 +809,7 @@ The response is a JSON object that contains the customer info.<br>
 <b>To do this on the app</b>, first make sure that a customer is selected,than click on the "Customer info" button (1).<br>
 After that, the customer info will appear in the designated area (2).<br><br>
 
-![App Customer info](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotoscustmer%20info.png)
+![App Customer info](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/custmer%20info.png)
 
 </details>
 
@@ -854,7 +854,7 @@ The response is a JSON object that contains the success status.<br>
 <b>To do this on the app</b>, first make sure that a customer is selected,than click on the "Activate customer (Billing)" button (1).<br>
 After that, the customer will be activated and you will see a message (2).<br><br>
 
-![App Activate customer (Billing)](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotosactivate_bil.png)
+![App Activate customer (Billing)](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/activate_bil.png)
 
 </details>
 
@@ -899,7 +899,7 @@ The response is a JSON object that contains the success status.<br>
 <b>To do this on the app</b>, first make sure that a customer is selected,than click on the "Deactivate customer (Billing)" button (1).<br>
 After that, the customer will be deactivated and you will see a message (2).<br><br>
 
-![App Deactivate customer (Billing)](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotosdeactivate_bil.png)
+![App Deactivate customer (Billing)](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/deactivate_bil.png)
 
 </details>
 
@@ -1004,7 +1004,7 @@ The response is a JSON object that contains the customer info.<br>
 <b>To do this on the app</b>, first make sure that a customer is selected,than click on the "Customer info" button (1).<br>
 After that, the customer info will appear in the designated area (2).<br><br>
 
-![App Customer info (Billing)](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotoscustomer%20infi_bil.png)
+![App Customer info (Billing)](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/customer%20infi_bil.png)
 
 </details>
 
@@ -1077,7 +1077,7 @@ The response is a JSON object that contains the deliveries list.<br>
 <b>To do this on the app</b>, first make sure that a company is selected,than select dates (1) and click on the "Get deliveries" button (2).<br>
 After that, the deliveries list will appear in the designated area (3).<br><br>
 
-![App Deliveries for company](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotosGet_Deliveries.png)
+![App Deliveries for company](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/Get_Deliveries.png)
 </details>
 
 <!-- Requesting invoices for company -->
@@ -1103,7 +1103,7 @@ response = requests.get(API_URL + "invoices/", params=params)
 <b> To do this on the app </b>, first make sure that a company is selected,than select dates (1) and click on the "Get invoices" button (2).<br>
 After that, the invoices list will appear in the designated area.<br><br>
 
-![App Invoices for company](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotosGet_Invoices.png)
+![App Invoices for company](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/Get_Invoices.png)
 </details>
 
 <!-- Requesting station sensors -->
@@ -1161,6 +1161,6 @@ The response is a JSON object that contains the station sensors list.<br>
 <b>To do this on the app</b>, first make sure that a station is selected,than select dates (1) and click on the "Get station sensors" button (2).<br>
 After that, the station sensors list will appear in the designated area .<br><br>
 
-![App Station sensors](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/PhotosPhotosGet_stationSensors.png)
+![App Station sensors](https://github.com/natavservices/Natav-Wikis/blob/main/Photos/Get_stationSensors.png)
 </details>
   
