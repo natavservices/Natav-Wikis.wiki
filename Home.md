@@ -1,1 +1,1 @@
-Welcome to the Natav-s-Wikis wiki!
+Welcome to the Natav's wiki!
